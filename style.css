@@ -1,0 +1,13 @@
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+font-family:Arial;color:white;text-align:center}
+.hero,.card,.profile{
+width:60%;margin:auto;margin-top:80px;
+padding:40px;background:rgba(255,255,255,.1);
+border-radius:20px}
+input,textarea{
+width:80%;padding:15px;margin:10px;border-radius:10px}
+button,.btn{
+background:#06b6d4;color:white;padding:15px 25px;
+border:none;border-radius:30px;text-decoration:none}
+img{border-radius:50%}
